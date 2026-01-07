@@ -1,6 +1,31 @@
 *{
     margin: 0;
     padding: 0px;
+    scroll-behavior: smooth;
+}
+
+#inicio{
+  scroll-margin-top: 70px;
+}
+
+#personajes{
+  scroll-margin-top: 100px;
+}
+
+#circuitos{
+  scroll-margin-top: 90px;
+}
+
+#items{
+  scroll-margin-top: 100px;
+}
+
+#modo_batalla{
+  scroll-margin-top: 90px;
+}
+
+#comprar{
+  scroll-margin-top: 90px;
 }
 
 body{
@@ -69,6 +94,8 @@ body{
 .navbar a:hover{
   background-color: white;
   color: black;
+  padding: 5px;
+  border-radius: 5px;
 }
 
 @font-face {
@@ -80,7 +107,7 @@ body{
 
 @font-face {
     font-family: 'PRO';
-    src: url(./fonts/FOT-RodinBokutoh\ Pro\ M.otf);
+    src: url(./fonts/SQR721N.TTF);
     font-size: medium;
     font-weight: normal;
 }
@@ -198,6 +225,7 @@ h1{
   grid-auto-columns: 24rem;
   animation: animate 12s linear
   infinite;
+  margin-top: 100px;
 }
 @keyframes animate{
   to{
@@ -246,8 +274,8 @@ h1{
   max-width: 1100px;
   margin: 0 auto;
   text-align: center;
-  margin-top: 25px;
-  margin-bottom: 25px;
+  margin-top: 85px;
+  margin-bottom: 5px;
 }
 
 .items-seccion h1{
@@ -446,3 +474,312 @@ h1{
   margin-bottom: 25px;
 }
 
+/*Modo Batalla*/
+.modo-batalla-contenedor{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 2 columnas de igual tamaño */
+  gap: 45px; /* Espacio entre imágenes */
+  max-width: 1200px;
+  max-height: 700px;
+  margin: 0 auto;
+  padding: 35px;
+  justify-items: center;
+  background-color: #0077b6;
+  border: 3px solid #00cfff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+}
+
+.circuitos-batalla-contenedor{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 columnas de igual tamaño */
+  gap: 45px; /* Espacio entre imágenes */
+  max-width: 1100px;
+  max-height: 900px;
+  margin: 0 auto;
+  padding: 35px;
+  justify-items: center;
+  background-color: #0077b6;
+  border: 3px solid #00cfff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+}
+
+.batalla img{
+  max-width: 350px;
+  max-height: 300px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  background-color: #0077b6;
+  border: 5px solid #00cfff;
+}
+
+.batalla img:hover{
+    transform: scale(1.05);
+}
+
+.modo-batalla-seccion {
+  background-color: #0077b6;
+  padding: 20px;
+  border: 3px solid #00cfff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.modo-batalla-descripcion {
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 17px;
+  background-color: #0077b6;
+  padding: 10px;
+  color: aliceblue;
+  border: 3px solid #00cfff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.modo-batalla-seccion h1{
+  font-family: 'Koopa';
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.batalla-nombre {
+  font-family: 'Koopa';
+  margin-top: 10px;
+  background: linear-gradient(to bottom, #00cfff, #0077aa);
+  border: 2px solid #00cfff;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 19px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s ease-in-out;
+  text-transform: uppercase;
+  cursor: default;
+}
+
+/*Comprar Juego*/
+.comprar-juego-contenedor{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr); /* 2 columnas de igual tamaño */
+  gap: 75px; /* Espacio entre imágenes */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px;
+  justify-items: center;
+  background-color: #0077b6;
+  border: 3px solid #00cfff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+}
+
+.comprar-juego img{
+  max-width: 1350px;
+  max-width: 400px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.comprar-juego img:hover{
+    transform: scale(1.05);
+}
+
+.comprar-juego-seccion {
+  background-color: #0077b6;
+  padding: 20px;
+  border: 3px solid #00cfff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 100px;
+  margin-bottom: 15px;
+}
+
+.comprar-juego-seccion h1{
+  font-family: 'Koopa';
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.juego-nombre button{
+  font-family: 'Koopa';
+  margin-top: 10px;
+  background: linear-gradient(to bottom, #00cfff, #0077aa);
+  border: 2px solid #00cfff;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 19px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s ease-in-out;
+  text-transform: uppercase;
+  cursor: default;
+}
+
+.juego-nombre a :hover{
+      transform: scale(1.05);
+}
+
+.juego-nombre a{
+  text-decoration: none;
+}
+
+/*Controles*/
+.controles-contenedor{
+  max-width: 700px;
+  max-height: 600px;
+  margin: 0 auto;
+  padding: 35px;
+  justify-items: center;
+  background-color: #0077b6;
+  border: 3px solid #00cfff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+}
+
+.controles img{
+  max-width: 650px;
+  max-width: 500px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.controles img:hover{
+    transform: scale(1.05);
+}
+
+.controles-seccion {
+  background-color: #0077b6;
+  padding: 20px;
+  border: 3px solid #00cfff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+  max-width: 650px;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+  margin-top: 100px;
+  margin-bottom: 35px;
+}
+
+.controles-seccion h1{
+  font-family: 'Koopa';
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+/*Modal*/
+
+.modal{
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-contenido{
+  font-family: 'PRO';
+  background-color: #005f99;
+  margin-top: 100px;
+  padding: 25px;
+  max-width: 450px;
+  position: relative;
+  color: white;
+  text-align: center;
+  border: 3px solid #00cfff;
+  border-radius: 25px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+  line-height: 22px;
+}
+
+.modal-contenido h2{
+  font-family: 'Koopa';
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.modal-informacion{
+  background-color: #0077b6;
+  padding: 15px;
+  border: 3px solid #00cfff;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+  max-width: 650px;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.modal-img{
+  width: 100%;
+  max-width: 250px;
+}
+
+.cerrar{
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/*footer*/
+.footer{
+  margin-top: 155px;
+  background: linear-gradient(to bottom, #00cfff, #0077aa);
+  border-top: 10px solid #00cfff;
+  padding: 45px;
+  border-radius: 10px;
+  transition: all 0.2s ease-in-out;
+  place-items: center;
+  cursor: default;
+}
+
+.footer h3{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.footer img{ 
+  display: inline;
+  width: 80px;                   
+  height: 80px;
+  object-fit: contain;             
+  padding: 5px;                 
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.footer img:hover{
+    transform: scale(1.05);
+}

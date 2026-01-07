@@ -13,17 +13,17 @@
         </div>
             <nav class="navbar">
             <ul>
-                <li> <a href=" ">Inicio</a></li>
-                <li> <a href=" ">Personajes</a></li>
-                <li> <a href=" ">Circuitos</a></li>
-                <li> <a href=" ">Items</a></li>
-                <li> <a href=" ">Karts</a></li>
-                <li> <a href=" ">Modo Batalla</a></li>
+                <li> <a href="#inicio">Inicio</a></li>
+                <li> <a href="#personajes">Personajes</a></li>
+                <li> <a href="#circuitos">Circuitos</a></li>
+                <li> <a href="#items">Items</a></li>
+                <li> <a href="#modo_batalla">Modo Batalla</a></li>
+                <li> <a href="#comprar">Comprar Juego</a></li>
                 <li> <a href="https://www.nintendo.com/es-mx/" target="_blank">Nintendo</a></li>
             </ul>
         </nav>
         <body>
-            <div class="contenedor-principal">
+            <div class="contenedor-principal" id="inicio">
             <img src="./art/mkdd_official_art.png" width="350px" height="375px" class="mkdd_inicio">
             <div class="card">
             <h1>¡EMPIEZA UNA NUEVA AVENTURA!</h1>
@@ -32,50 +32,180 @@
                 ¡Los combos de personajes y habilidades nunca fueron tan emocionantes!<br>
                 Cada carrera es un campo de batalla lleno de caparazones, plátanos, rayos y velocidad descontrolada. Uno conduce, el otro lanza objetos… ¡y pueden cambiar en cualquier momento! Solo los equipos más coordinados dominarán la locura de cada circuito.
             </div>
+            </div>
+            
+            <!--Controles-->
+            <div class="controles-seccion">
+            <h1>CONTROLES</h1>
+            <div class="controles-contenedor">
+            <div class="controles">
+            <img src="./art/Control NGC.png" alt="Mario Kart Double Dash!!" onclick="audio.play()">
+            </div>
+            </div>
+            </div>
 
-            <div class="personajes-seccion">
+            <!--Personajes-->
+            <div class="personajes-seccion" id="personajes">
             <h1>PERSONAJES</h1>
             <div class="personajes-contenedor">
-
+                        <!-- Modal Mario & Luigi -->
             <div class="character">
-            <img src="./personajes/mario_luigi.png" alt="Mario y Luigi" onclick="audio.play()">
+            <img src="./personajes/mario_luigi.png" class="abrirModal" alt="Mario y Luigi" onclick="audio.play()">
             <div class="personajes-nombre">Mario & Luigi</div>
+            <div class="modal">
+                <div class="modal-contenido">
+                <span class="cerrar">&times;</span>
+                <img src="personajes/mario_luigi.png" alt="Mario y Luigi" class="modal-img">
+                <div class="modal-informacion">
+                    <h2>MARIO & LUIGI</h2>
+                    <p>
+                    Los hermanos más famosos del Reino Champiñón forman un dúo equilibrado y confiable. Mario aporta liderazgo y experiencia, mientras que Luigi complementa con su agilidad y estilo más precavido. Juntos representan el balance perfecto entre control, velocidad y versatilidad en la pista.
+                    </p>
+                </div>
+                </div>
             </div>
+            </div>
+                        <!-- Modal Peach & Daisy -->
             <div class="character">
-            <img src="./personajes/peach_daisy.png" alt="Peach y Daisy" onclick="audio.play()">
+            <img src="./personajes/peach_daisy.png" class="abrirModal" alt="Peach y Daisy" onclick="audio.play()">
             <div class="personajes-nombre">Peach & Daisy</div>
+            <div class="modal">
+                <div class="modal-contenido">
+                <span class="cerrar">&times;</span>
+                <img src="personajes/peach_daisy.png" alt="Peach y Daisy" class="modal-img">
+                <div class="modal-informacion">
+                    <h2>PEACH & DAISY</h2>
+                    <p>
+                    Las princesas del Reino Champiñón y Sarasaland combinan encanto y velocidad. Peach aporta precisión y control, mientras que Daisy añade energía y audacia. Su estilo ágil y armonioso las hace ideales para curvas cerradas y maniobras elegantes en la pista.
+                    </p>
+                </div>
+                </div>
             </div>
+            </div>
+                        <!-- Modal Yoshi & Birdo -->
             <div class="character">
-            <img src="./personajes/yoshi_birdo.png" alt="Yoshi y Birdo" onclick="audio.play()">
-            <div class="personajes-nombre">Yoshi & Birdo</div>
-            </div>
-            <div class="character">
-            <img src="./personajes/baby_ml.png" alt="Bebe Mario y Bebe Luigi" onclick="audio.play()">
-            <div class="personajes-nombre">Baby Mario & Baby Luigi</div>
-            </div>
-            <div class="character">
-            <img src="./personajes/kt_pt.png" alt="Koopa Troopa y Paratroopa" onclick="audio.play()">
-            <div class="personajes-nombre">Koopa Troopa & Paratroopa</div>
-            </div>
-            <div class="character">
-            <img src="./personajes/toad_toadette.png" alt="Toad y Toadette" onclick="audio.play()">
-            <div class="personajes-nombre">Toad & Toadette</div>
-            </div>
-            <div class="character">
-            <img src="./personajes/wario_waluigi.png" alt="Wario y Waluigi" onclick="audio.play()">
-            <div class="personajes-nombre">Wario & Waluigi</div>
-            </div>
-            <div class="character">
-            <img src="./personajes/kongs.png" alt="DK y Diddy Kong" onclick="audio.play()">
-            <div class="personajes-nombre">DK & Diddy Kong</div>
-            </div>
-            <div class="character">
-            <img src="./personajes/bowser_bjr.png" alt="Bowser y Bowser Jr." onclick="audio.play()">
-            <div class="personajes-nombre">Bowser & Bowser Jr.</div>
-            </div>
-            </div>
-            </div>
+            <img src="./personajes/yoshi_birdo.png" class="abrirModal" alt="Yoshi y Birdo" onclick="audio.play()">
 
+            <div class="personajes-nombre">Yoshi & Birdo</div>
+            <div class="modal">
+                <div class="modal-contenido">
+                <span class="cerrar">&times;</span>
+                <img src="personajes/yoshi_birdo.png" alt="Yoshi y Birdo" class="modal-img">
+                <div class="modal-informacion">
+                    <h2>YOSHI & BIRDO</h2>
+                    <p>
+                    Este dúo combina ternura y potencia. Yoshi es ágil y equilibrado, mientras que Birdo aporta fuerza con sus proyectiles de huevos. Juntos ofrecen un estilo versátil, capaz de moverse con rapidez y sorprender a los rivales con ataques precisos en la pista.
+                    </p>
+                </div>
+                </div>
+            </div>
+            </div>
+                        <!-- Modal Bebe Mario y Bebe Luigi -->
+            <div class="character">
+            <img src="./personajes/baby_ml.png" class="abrirModal" alt="Bebe Mario y Bebe Luigi" onclick="audio.play()">
+            <div class="personajes-nombre">Bebé Mario & Bebé Luigi</div>
+            <div class="modal">
+                <div class="modal-contenido">
+                <span class="cerrar">&times;</span>
+                <img src="personajes/baby_ml.png" alt="Bebe Mario y Bebe Luigi" class="modal-img">
+                <div class="modal-informacion">
+                    <h2>Bebé Mario & Bebé Luigi</h2>
+                    <p>
+                    Los hermanos en versión bebé son pequeños pero sorprendentemente rápidos. Bebé Mario aporta velocidad y determinación, mientras que Bebé Luigi suma agilidad y un toque de travesura. Su tamaño ligero los hace ideales para maniobras rápidas, aceleraciones instantáneas y aprovechar cada atajo de la pista.
+                    </p>
+                </div>
+                </div>
+            </div>
+            </div>
+                        <!-- Modal Koopa Troopa y Paratroopa -->
+            <div class="character">
+            <img src="./personajes/kt_pt.png" class="abrirModal" alt="Koopa Troopa y Paratroopa" onclick="audio.play()">
+            <div class="personajes-nombre">Koopa Troopa & Paratroopa</div>
+            <div class="modal">
+                <div class="modal-contenido">
+                <span class="cerrar">&times;</span>
+                <img src="personajes/kt_pt.png" alt="Koopa Troopa y Paratroopa" class="modal-img">
+                <div class="modal-informacion">
+                    <h2>KOOPA TROOPA & PARATROOPA</h2>
+                    <p>
+                    Koopa y su compañero alado son reconocidos como un dúo ágil y versátil. Koopa Troopa ofrece control y estabilidad, mientras que Paratroopa añade un extra de maniobrabilidad gracias a sus saltos. Juntos son perfectos para quienes prefieren un estilo equilibrado y ligero, ideal para curvas cerradas y cambios rápidos de dirección.
+                    </p>
+                </div>
+                </div>
+            </div>
+            </div>
+                        <!-- Modal Toad y Toadette -->
+            <div class="character">
+            <img src="./personajes/toad_toadette.png" class="abrirModal" alt="Toad y Toadette" onclick="audio.play()">
+            <div class="personajes-nombre">Toad & Toadette</div>
+            <div class="modal">
+                <div class="modal-contenido">
+                <span class="cerrar">&times;</span>
+                <img src="personajes/toad_toadette.png" alt="Toad y Toadette" class="modal-img">
+                <div class="modal-informacion">
+                    <h2>TOAD & TOADETTE</h2>
+                    <p>
+                    Los Toads del reino champiñon se destacan por su agilidad y rapidez desde el inicio. Toad aporta destreza y consistencia, mientras que Toadette añade un toque de energía y maniobrabilidad extra. Juntos son ideales para quienes buscan velocidad rápida y control preciso en curvas y atajos.
+                    </p>
+                </div>
+                </div>
+            </div>
+            </div>
+                        <!-- Modal Wario y Waluigi -->
+            <div class="character">
+            <img src="./personajes/wario_waluigi.png" class="abrirModal" alt="Wario y Waluigi" onclick="audio.play()">
+            <div class="personajes-nombre">Wario & Waluigi</div>
+            <div class="modal">
+                <div class="modal-contenido">
+                <span class="cerrar">&times;</span>
+                <img src="personajes/wario_waluigi.png" alt="Wario y Waluigi" class="modal-img">
+                <div class="modal-informacion">
+                    <h2>WARIO & WALUIGI</h2>
+                    <p>
+                    Un equipo tramposo que combina la fuerza bruta y astucia. Wario aporta potencia y velocidad en línea recta, mientras que Waluigi destaca por su alcance y maniobrabilidad. Juntos son perfectos para los que buscan un estilo agresivo, chocando y adelantando a los rivales con un toque de caos.
+                    </p>
+                </div>
+                </div>
+            </div>
+            </div>
+                        <!-- Modal DK y Diddy Kong -->
+            <div class="character">
+            <img src="./personajes/kongs.png" class="abrirModal" alt="DK y Diddy Kong" onclick="audio.play()">
+            <div class="personajes-nombre">DK & Diddy Kong</div>
+            <div class="modal">
+                <div class="modal-contenido">
+                <span class="cerrar">&times;</span>
+                <img src="personajes/kongs.png" alt="DK y Diddy Kong" class="modal-img">
+                <div class="modal-informacion">
+                    <h2>DK & DIDDY KONG</h2>
+                    <p>
+                    ¡El pais de Donkey Kong esta aqui! Los simios bananas se destacan por su fuerza y peso máximo. Juntos combinan potencia y agilidad, perfectos para quienes buscan dominar la pista con fuerza bruta y destreza.
+                    </p>
+                </div>
+                </div>
+            </div>
+            </div>
+                        <!-- Modal Bowser y Bowser Jr. -->
+            <div class="character">
+            <img src="./personajes/bowser_bjr.png" class="abrirModal" alt="Bowser y Bowser Jr." onclick="audio.play()">
+            <div class="personajes-nombre">Bowser & Bowser Jr.</div>
+            <div class="modal">
+                <div class="modal-contenido">
+                <span class="cerrar">&times;</span>
+                <img src="personajes/bowser_bjr.png" alt="Bowser y Bowser Jr." class="modal-img">
+                <div class="modal-informacion">
+                    <h2>BOWSER & BOWSER Jr.</h2>
+                    <p>
+                    El Rey de los Koopas y su hijo forman un dúo intimidante en la pista. Bowser aporta fuerza y velocidad pesada, mientras que Bowser Jr. añade agilidad y travesura. Su combinación los hace poderosos y difíciles de detener, ideales para quienes prefieren arrasar a sus rivales con pura fuerza y estrategias astutas.
+                    </p>
+                </div>
+                </div>
+            </div>
+            </div>      
+
+            </div>
+            </div>
+            <!--Seccion Circuitos Grand Prix-->
             <!--Carrusel de imagenes-->
             <div class="wrapper">
                 <img src="./art/circuito1.png" width="320px" height="180px">
@@ -122,8 +252,8 @@
             </div>
             <button class="boton-siguiente" onclick="sonido_derecha.play()">►</button>
             </div>
-
-            <div class="circuitos-seccion">
+            <!--Circuitos-->
+            <div class="circuitos-seccion" id="circuitos">
             <h1>CIRCUITOS</h1>
             <div class="logotipo-grand-prix">
             <img src="./circuitos/mushroom_cup_logo.png" alt="Copa Champiñon">
@@ -215,8 +345,8 @@
             </div>
             </div>
             </div>
-
-            <div class="items-seccion">
+            <!--Seccion Items-->
+            <div class="items-seccion" id="items">
             <h1>ITEMS</h1>
             <div class="items-contenedor">
             <div class="items">
@@ -299,13 +429,94 @@
             </div>
             </div>
             </div>
-
+            <br>
+            <!--Seccion Modo Batalla-->
+            <div class="modo-batalla-seccion" id="modo_batalla">
+            <h1>MODO BATALLA</h1>
+            <div class="modo-batalla-contenedor">
+            <div class="batalla">
+            <img src="./circuitos/batalla_globos.png" alt="Batalla Globos" onclick="audio.play()">
+            <div class="batalla-nombre">Batalla de Globos</div>
+            <div class="modo-batalla-descripcion"> Un modo de juego disponible de 2 a 4 jugadores. Cada jugador comienza con tres globos. El objetivo es ser el último jugador con globos tras una feroz batalla usando cualquier objeto que consigas. Cada vez que tu personaje recibe un impacto, pierdes un globo. Revienta todos los globos de tu oponente para ganar la partida.
+            Obstáculos como bloques de objetos falsos o plátanos también pueden ser útiles, siempre y cuando te asegures de no chocar contra ellos.
+            </div>
+            </div>
+            <div class="batalla">
+            <img src="./circuitos/batalla_bob-ombas.png" alt="Batalla Bob-ombas" onclick="audio.play()">
+            <div class="batalla-nombre">¡Bombardeo!</div>
+            <div class="modo-batalla-descripcion"> En Explosión Bob-omb, cada oponente debe atacarse mutuamente con una Bob-omb. Cada vez que un oponente es alcanzado por una explosión, quien la lanzó obtiene un punto. Si un oponente tiene un punto y se ve involucrado en una explosión, ese punto se transfiere al lanzador de bombas. Si hay dos oponentes involucrados, gana el primero en obtener tres estrellas. Si hay tres o cuatro oponentes involucrados, gana el primero en obtener cuatro estrellas. 
+            </div>
+            </div>
+            <div class="batalla">
+            <img src="./circuitos/batalla_sol.png" alt="Batalla Sol" onclick="audio.play()">
+            <div class="batalla-nombre">¡Consigue el Sol!</div>
+            <div class="modo-batalla-descripcion"> Un Shine Sprite caerá en medio del marcador de batalla. Cuando un oponente lo consiga, se iniciará un cronómetro. Todos los demás tendrán 60 segundos para conseguirlo. Si el oponente golpea o recibe un golpe con cualquier objeto, soltará el Shine Sprite y el cronómetro se detendrá, aumentando el tiempo. Quien consiga retener el Shine Sprite hasta que se acabe el tiempo, gana. Una flecha rastrea la ubicación y el movimiento del Shine Sprite.
+            </div>
+            </div>
+            </div>
+            </div>
+            <br>
+            <div class="modo-batalla-seccion">
+            <h1>CIRCUITOS DEL MODO BATALLA</h1>
+            <div class="circuitos-batalla-contenedor">
+            <div class="batalla">
+            <img src="./circuitos/Cookie_Land.png" alt="Circuito Cookie Land" onclick="audio.play()">
+            <div class="batalla-nombre">Galletalandia</div>
+            </div>
+            <div class="batalla">
+            <img src="./circuitos/Block_City.png" alt="Circuito Block City" onclick="audio.play()">
+            <div class="batalla-nombre">Ciudad Bloque</div>
+            </div>
+            <div class="batalla">
+            <img src="./circuitos/Luigi's_Mansion.png" alt="Circuito Luigi's Mansion" onclick="audio.play()">
+            <div class="batalla-nombre">Luigi's Mansion</div>
+            </div>
+            <div class="batalla">
+            <img src="./circuitos/Nintendo_Gamecube.png" alt="Circuito NGC" onclick="audio.play()">
+            <div class="batalla-nombre">Nintendo GameCube</div>
+            </div>
+            <div class="batalla">
+            <img src="./circuitos/Pipe_Plaza.png" alt="Plaza Tuberia" onclick="audio.play()">
+            <div class="batalla-nombre">Plaza Tuberia</div>
+            </div>
+            <div class="batalla">
+            <img src="./circuitos/Tilt-a-Kart.png" alt="Tilt-a-Kart" onclick="audio.play()">
+            <div class="batalla-nombre">Tilt-a-Kart</div>
+            </div>
+            </div>
+            </div>
+            </div>
+            <!--Seccion Comprar Juego-->
+            <div class="comprar-juego-seccion" id="comprar">
+            <h1>¡DISPONIBLE PARA NINTENDO GAMECUBE!</h1>
+            <div class="comprar-juego-contenedor">
+            <div class="comprar-juego">
+            <img src="./art/mkdd_portrait_art.png" alt="Mario Kart Double Dash!!" onclick="audio.play()">
+            <img src="./art/mkdd_disc.png" alt="Mario Kart Double Dash!! Disco" onclick="audio.play()">
+            <div class="juego-nombre"><a href="https://www.amazon.com/Mario-Kart-Double-Dash-Renewed-Gamecube/dp/B07KQD7W2G" title="Comprar" target="_blank"><button>¡COMPRAR JUEGO AHORA MISMO!</button></a></div>
+            </div>
+            </div>
             </div> <!--Contenedor-->
+            <!--Footer-->
+            <div class ="footer">
+            <footer>
+            <img src="./art/ESRB-Certified.svg">
+            <a href="https://www.nintendo.com/es-mx/" title="Nintendo" target="_blank">
+            <img src="./art/nintendo-logo.jpg">
+            </a>
+            <a href="x.com/JhastemShastem.com" title="Twitter" target="_blank">
+            <img src="./art/twitter-x-icon.webp">
+            </a>
+            <a href="https://github.com/JhastemDev" title="GitHub" target="_blank">
+            <img src="./art/github_logo.webp">
+            </a>
+            <a href="https://github.com/JhastemDev" title="JhastemDev" target="_blank">
+            <img src="./art/JhastemDev_Logo.png">
+            </a>
+            <h3>© Nintendo 2026. Los juegos son propiedad de sus respectivos dueños. Nintendo of America Inc. La sede se encuentra en Redmond, Washington, EE. UU.</h3>
+            </div>
+            </footer>
+
             <script src="./main.js"></script>
         </body>
-    <footer>
-        <br>
-        <br>
-        <h1>Nintendo 2025</h1>
-    </footer>
 </html>

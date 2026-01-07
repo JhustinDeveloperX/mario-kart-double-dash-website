@@ -29,3 +29,28 @@ document.querySelector('.boton-siguiente').addEventListener('click', () => {
 });
 
 window.addEventListener('load', updateSlider);
+
+/* Modal */
+const botonesAbrir = document.querySelectorAll(".abrirModal");
+
+botonesAbrir.forEach(boton => {
+  boton.addEventListener("click", () => {
+    const modal = boton.closest(".character").querySelector(".modal");
+    modal.style.display = "flex";
+  });
+});
+
+document.querySelectorAll(".cerrar").forEach(cerrar => {
+  cerrar.addEventListener("click", () => {
+    cerrar.closest(".modal").style.display = "none";
+  });
+});
+
+document.querySelectorAll(".modal").forEach(modal => {
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) {
+      modal.style.display = "none";
+    }
+  });
+});
+
